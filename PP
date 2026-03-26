@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pelindo Place</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+section {
+  padding: 60px 10%;
+}
+
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab') center/cover;
+  display: flex;
+  align-items: center;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  max-width: 600px;
+}
+
+.btn {
+  padding: 12px 20px;
+  margin-right: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: gold;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+/* TRUST */
+.trust {
+  text-align: center;
+}
+
+.trust-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  gap: 40px;
+}
+
+.about img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+/* SPACE */
+.space-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+/* FACILITIES */
+.facilities {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  text-align: center;
+}
+
+/* CTA */
+.cta {
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: #aaa;
+  padding: 30px 10%;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Premium Office Space di Surabaya</h1>
+    <p>Lokasi strategis. Siap pakai. Akses mudah.</p>
+    <button class="btn primary">Book Site Visit</button>
+    <button class="btn secondary">Explore Space</button>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+  <h2>Dipercaya oleh berbagai bisnis</h2>
+  <div class="trust-grid">
+    <div>20+ Tenant</div>
+    <div>Lokasi Strategis</div>
+    <div>Akses Mudah</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <img src="https://images.unsplash.com/photo-1497366216548-37526070297c">
+  <div>
+    <h2>Tentang Pelindo Place</h2>
+    <p>Kawasan office dan commercial untuk mendukung bisnis modern dengan akses strategis.</p>
+    <ul>
+      <li>Office Tower</li>
+      <li>Commercial Area</li>
+      <li>Strategic Location</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SPACE -->
+<section>
+  <h2>Available Spaces</h2>
+  <div class="space-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72">
+      <div class="card-content">
+        <h3>Office Space</h3>
+        <p>50 - 500 sqm</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1556741533-6e6a62bd8b49">
+      <div class="card-content">
+        <h3>Retail Space</h3>
+        <p>High traffic area</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503428593586-e225b39bddfe">
+      <div class="card-content">
+        <h3>Event Space</h3>
+        <p>Flexible area</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FACILITIES -->
+<section>
+  <h2>Facilities</h2>
+  <div class="facilities">
+    <div>Parking</div>
+    <div>Security 24h</div>
+    <div>F&B</div>
+    <div>Meeting Room</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Ready pindahin bisnis kamu?</h2>
+  <button class="btn primary">Contact Marketing</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Pelindo Place</p>
+  <p>Surabaya, Indonesia</p>
+</footer>
+
+</body>
+</html>
